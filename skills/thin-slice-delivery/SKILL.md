@@ -47,8 +47,3 @@ stop and cut a smaller slice.
 Single-file, single-function changes that are already minimal. Slicing those
 adds ceremony without reducing risk.
 
-## Attribution
-
-Mechanism adapted and rewritten from the `incremental-implementation` skill in
-[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) by
-Addy Osmani, MIT License. This file is an independent rewrite, not a copy.
