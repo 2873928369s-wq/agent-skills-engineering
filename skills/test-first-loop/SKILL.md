@@ -50,8 +50,3 @@ lock in structure before you understand the problem.
 - Skipping the red step "because the fix is obvious" — for bug fixes, the
   failing test first is what proves the bug existed and stays fixed.
 
-## Attribution
-
-Mechanism adapted and rewritten from the `tdd` skill in
-[mattpocock/skills](https://github.com/mattpocock/skills) by Matt Pocock,
-MIT License. This file is an independent rewrite, not a copy.
