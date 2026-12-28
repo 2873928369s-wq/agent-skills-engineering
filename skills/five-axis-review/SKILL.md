@@ -42,8 +42,3 @@ you would have written it. Block on real problems, not taste.
   integration suite"). Never claim a check you did not perform.
 - If the change is good, approve plainly and note anything worth a follow-up.
 
-## Attribution
-
-Mechanism adapted and rewritten from the `code-review-and-quality` skill in
-[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) by
-Addy Osmani, MIT License. This file is an independent rewrite, not a copy.
