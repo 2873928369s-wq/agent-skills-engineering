@@ -29,8 +29,6 @@ you would have written it. Block on real problems, not taste.
 4. **Security** — Inputs validated at boundaries, no secrets in code or logs,
    authorization checked where data is accessed, no unsafe string building
    for queries or commands, sensitive data not leaked in errors.
-   authorization checked where data is accessed, no unsafe string building
-   for queries or commands, sensitive data not leaked in errors.
 5. **Performance** — No accidental quadratic loops or N+1 queries on hot
    paths, no unbounded work per request, caching only where invalidation is
    understood. Flag measured problems, not speculative micro-optimizations.
